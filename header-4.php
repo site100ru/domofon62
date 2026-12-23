@@ -69,12 +69,12 @@
                                         <img src="https://domofon62.ru/wp-content/themes/domoftwo/img/ico/telegram-ico.svg" alt="" width="40" height="40">
                                         <p class="chasy fw-bold p-0 m-0">@RDK62bot</p>
                                     </a>
-									<button type="button" data-bs-toggle="modal" data-bs-target="#dostupModal" class="btn-reset mt-2 d-inline-block"><span class="action-btn">Доступ к услугам</span></button>
+									<a href="https://dostup.domofon62.ru/dostup/#home" class="btn-reset p-0 mt-2 d-inline-block text-decoration-none"><span class="action-btn">Доступ к услугам</span></a>
                                 </li>
 								<li class="d-none d-lg-inline-block">
-									<button type="button" class="btn-reset" data-bs-toggle="modal" data-bs-target="#dostupModal">
+									<a href="https://dostup.domofon62.ru/dostup/#home" class="btn-reset text-decoration-none">
 										<span class="action-btn" style="border-radius: 0;">Доступ к услугам</span>
-									</button>
+									</a>
 								</li>
                             </ul>',
                         'depth'  => 0,

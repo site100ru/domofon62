@@ -99,9 +99,9 @@
 				</div>
 			</div>
 			<div>
-				<button type="button" class="btn-reset" data-bs-toggle="modal" data-bs-target="#dostupModal">
+				<a href="https://dostup.domofon62.ru/dostup/#home" class="btn-reset text-decoration-none">
 					<span class="action-btn">Получить доступ</span>
-				</button>
+				</a>
 			</div>
 		</div>
 
