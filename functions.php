@@ -76,7 +76,7 @@ function price_new_wrap() {
 	<div class="col-6 col-md-12">
 		<!--a href="<?php echo $url;  ?>" class="buy-btn">Заказать</a-->
 		<?php $product = wc_get_product( get_the_ID() ); /* get the WC_Product Object */ ?>
-			<button type="button" onclick="getName( '<?php echo esc_js( $product->get_name() ); ?>' );" class="btn-reset buy-btn" data-bs-toggle="modal" data-bs-target="#productModal">Заказать</button>
+		<button type="button" onclick="getName( '<?php echo esc_js( $product->get_name() ); ?>' );" class="btn-reset buy-btn" data-bs-toggle="modal" data-bs-target="#productModal">Заказать</button>
 	</div>
 </div>
 <?php
@@ -2419,4 +2419,12 @@ function send_cf7_to_max($contact_form) {
             'body' => json_encode(['text' => $message]),
         ]
     );
+}
+
+add_action( 'template_redirect', 'domofon62_dostup_redirect' );
+function domofon62_dostup_redirect() {
+	if ( is_page( 'dostup-k-uslugam' ) ) {
+		wp_redirect( 'https://dostup.domofon62.ru/dostup/#home', 302 );
+		exit;
+	}
 }
