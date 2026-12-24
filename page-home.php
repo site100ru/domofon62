@@ -306,7 +306,34 @@ $('#card-doors').on('click', function() {
 	</div>
 </section>
 
-<section class="home-banner">
+<?php /* Новогоднее поздравление: после праздников удалить эту секцию и класс second-section-home у баннера ниже */ ?>
+<section class="second-section-home">
+	<div class="container">
+		<div class="row">
+			<div class="col happy-ny-container" style="padding-top: 80px;">
+				<div class="bg-white rounded" style="overflow: hidden;">
+					<div class="row">
+						<div class="col-md-8 order-md-2">
+							<div class="row justify-content-center align-items-center h-100">
+								<div class="col-md-10">
+									<div class="px-3 px-md-0 py-5 py-md-0">
+										<h3 class="mb-4">Уважаемые абоненты, поздравляем вас с&nbsp;Новым годом!</h3>
+										<p class="mb-0">Обратите внимание на график работы в праздничные дни: заявки будут приниматься <span>2 и 5 января</span>, а выполнение — <span>3 и 6 января.</span></p>
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="col-md-4 order-md-1">
+							<img src="<?php echo get_template_directory_uri(); ?>/img/happy-ny-section-img.jpg" class="w-100" width="360" height="360" alt="" loading="lazy">
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+<section class="home-banner second-section-home">
 	<div class="container">
 		<div class="home-banner__track home-banner__track--desktop">
 			<a href="<?php echo esc_url( home_url( '/uslugi/umny-domofon/' ) ); ?>" class="home-banner__slide is-active">
